@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="ELMOR — Tecnologia e Games. Uma vitrine de produtos de tecnologia e games.">
+<title>ELMOR | Tecnologia e Games</title>
+<style>
+:root{--bg:#080d18;--panel:#111a2b;--panel2:#172238;--gold:#e9b949;--text:#f5f7fb;--muted:#aab5c7;--line:#26344c}
+*{box-sizing:border-box}body{margin:0;background:#f4f6fa;color:#172033;font:16px/1.5 Arial,Helvetica,sans-serif}
+header{background:var(--bg);color:var(--text);border-bottom:1px solid #26344c}
+.wrap{max-width:1120px;margin:auto;padding:0 20px}
+.top{height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:3px;font-size:25px}
+.mark{width:38px;height:38px;border:2px solid var(--gold);transform:skew(-12deg);display:grid;place-items:center;color:var(--gold);font-size:20px}
+.brand small{display:block;font-size:9px;letter-spacing:4px;color:#c5cedc;font-weight:500}
+nav{display:flex;gap:24px;padding:0 0 16px;color:#d7deea;font-size:14px}
+nav a{color:inherit;text-decoration:none}nav a:hover{color:var(--gold)}
+.search{width:min(360px,40vw);padding:11px 14px;border-radius:8px;border:1px solid #34425a;background:#111a2b;color:white}
+.hero{background:linear-gradient(110deg,#0a1222 10%,#10244a 65%,#080d18);color:white;padding:58px 0}
+.hero-in{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:30px}
+.eyebrow{color:var(--gold);font-weight:bold;letter-spacing:2px;text-transform:uppercase;font-size:12px}
+h1{font-size:clamp(34px,5vw,54px);line-height:1.06;margin:12px 0}
+.hero p{color:#c4cede;max-width:540px}
+.hero-art{min-height:210px;border:1px solid #30466c;border-radius:18px;background:radial-gradient(circle at 50% 45%,#2858a5,#101b31 58%,#0a1222);display:grid;place-items:center;font-size:76px}
+.btn{display:inline-block;background:var(--gold);color:#171717;text-decoration:none;padding:12px 18px;border-radius:8px;font-weight:800;margin-top:12px}
+section{padding:36px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:18px}
+h2{margin:0;font-size:25px}.muted{color:#68758a;font-size:14px}
+.categories{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.cat{background:white;border:1px solid #e0e5ed;border-radius:12px;padding:18px;text-decoration:none;color:#172033;font-weight:700}
+.cat span{display:block;font-size:26px;margin-bottom:8px}
+.products{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{background:white;border:1px solid #e0e5ed;border-radius:13px;overflow:hidden}
+.product-art{height:145px;background:linear-gradient(145deg,#e8edf5,#d7e0ee);display:grid;place-items:center;font-size:54px}
+.card-body{padding:15px}.tag{font-size:11px;color:#8a6413;font-weight:bold;text-transform:uppercase;letter-spacing:1px}
+.card h3{font-size:16px;margin:6px 0}.price{font-size:20px;font-weight:800;margin:10px 0 0}
+.note{font-size:12px;color:#778296;margin-top:10px}
+.card .btn{display:block;text-align:center;margin-top:12px;padding:10px;font-size:14px}
+.info{background:#e9eef6;border:1px solid #d8e0ec;padding:17px;border-radius:12px;color:#46536a;font-size:14px}
+footer{background:var(--bg);color:#c2cada;padding:28px 0;margin-top:20px;font-size:13px}
+@media(max-width:760px){.top{height:auto;padding:18px 0;flex-wrap:wrap}.search{order:3;width:100%}nav{gap:15px;overflow:auto;white-space:nowrap}.hero-in{grid-template-columns:1fr}.hero-art{min-height:150px}.categories{grid-template-columns:repeat(2,1fr)}.products{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:390px){.products{grid-template-columns:1fr}.product-art{height:130px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <div class="top">
+   <div class="brand"><div class="mark">E</div><div>ELMOR<small>TECNOLOGIA E GAMES</small></div></div>
+   <input class="search" id="search" type="search" placeholder="Buscar produtos..." aria-label="Buscar produtos">
+  </div>
+  <nav><a href="#inicio">Início</a><a href="#categorias">Categorias</a><a href="#destaques">Destaques</a><a href="#sobre">Sobre a ELMOR</a></nav>
+ </div>
+</header>
+<main>
+ <section class="hero" id="inicio"><div class="wrap hero-in">
+  <div><div class="eyebrow">Tecnologia • Games • Acessórios</div><h1>Tecnologia que acompanha você.</h1><p>Encontre acessórios e equipamentos para estudar, trabalhar e jogar. Uma vitrine feita para facilitar sua busca.</p><a class="btn" href="#destaques">Explorar produtos</a></div>
+  <div class="hero-art" aria-label="Ilustração de tecnologia">⌨️ 🎧 🖱️</div>
+ </div></section>
+ <section id="categorias"><div class="wrap"><div class="section-head"><h2>Explore por categoria</h2><span class="muted">Escolha o que procura</span></div>
+  <div class="categories">
+   <a class="cat" href="#destaques" data-filter="Informática"><span>💻</span>Informática</a>
+   <a class="cat" href="#destaques" data-filter="Games"><span>🎮</span>Games</a>
+   <a class="cat" href="#destaques" data-filter="Periféricos"><span>⌨️</span>Periféricos</a>
+   <a class="cat" href="#destaques" data-filter="Acessórios"><span>🔌</span>Acessórios</a>
+  </div>
+ </div></section>
+ <section id="destaques"><div class="wrap"><div class="section-head"><h2>Produtos em destaque</h2><span class="muted">Vitrine demonstrativa</span></div>
+  <div class="products" id="products">
+   <article class="card" data-category="Periféricos"><div class="product-art">🎧</div><div class="card-body"><div class="tag">Periféricos</div><h3>Headset gamer</h3><div class="muted">Conforto para jogos e chamadas</div><div class="price">Consulte o preço</div><div class="note">Produto demonstrativo. Adicione um link autorizado quando estiver elegível.</div><a class="btn" href="#sobre">Link em preparação</a></div></article>
+   <article class="card" data-category="Periféricos"><div class="product-art">⌨️</div><div class="card-body"><div class="tag">Periféricos</div><h3>Teclado para jogos</h3><div class="muted">Opção para seu setup</div><div class="price">Consulte o preço</div><div class="note">Produto demonstrativo. Adicione um link autorizado quando estiver elegível.</div><a class="btn" href="#sobre">Link em preparação</a></div></article>
+   <article class="card" data-category="Games"><div class="product-art">🎮</div><div class="card-body"><div class="tag">Games</div><h3>Controle para PC</h3><div class="muted">Para jogos compatíveis</div><div class="price">Consulte o preço</div><div class="note">Produto demonstrativo. Adicione um link autorizado quando estiver elegível.</div><a class="btn" href="#sobre">Link em preparação</a></div></article>
+   <article class="card" data-category="Informática"><div class="product-art">🖥️</div><div class="card-body"><div class="tag">Informática</div><h3>Monitor</h3><div class="muted">Mais espaço para suas tarefas</div><div class="price">Consulte o preço</div><div class="note">Produto demonstrativo. Adicione um link autorizado quando estiver elegível.</div><a class="btn" href="#sobre">Link em preparação</a></div></article>
+  </div>
+ </div></section>
+ <section id="sobre"><div class="wrap"><div class="info"><strong>Sobre esta versão:</strong> este é o primeiro protótipo visual da ELMOR. Os produtos e textos são exemplos, não ofertas reais. Preços, disponibilidade, imagens e links precisam ser conferidos antes de publicar. A ELMOR não processa pagamentos nem realiza entregas nesta versão.</div></div></section>
+</main>
+<footer><div class="wrap">© 2026 ELMOR Tecnologia e Games · Protótipo de vitrine. Consulte sempre as condições do vendedor antes de comprar.</div></footer>
+<script>
+const search=document.getElementById('search');
+const cards=[...document.querySelectorAll('.card')];
+let active='';
+function filter(){const q=search.value.toLowerCase();cards.forEach(c=>{const matchText=c.innerText.toLowerCase().includes(q);const matchCat=!active||c.dataset.category===active;c.style.display=matchText&&matchCat?'':'none';});}
+search.addEventListener('input',filter);
+document.querySelectorAll('[data-filter]').forEach(a=>a.addEventListener('click',()=>{active=a.dataset.filter;filter();}));
+</script>
+</body></html>
