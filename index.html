@@ -3,85 +3,69 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="ELMOR — Tecnologia e Games. Uma vitrine de produtos de tecnologia e games.">
-<title>ELMOR | Tecnologia e Games</title>
+<title>ELMOR | Tecnologia acessível</title>
 <style>
-:root{--bg:#080d18;--panel:#111a2b;--panel2:#172238;--gold:#e9b949;--text:#f5f7fb;--muted:#aab5c7;--line:#26344c}
-*{box-sizing:border-box}body{margin:0;background:#f4f6fa;color:#172033;font:16px/1.5 Arial,Helvetica,sans-serif}
-header{background:var(--bg);color:var(--text);border-bottom:1px solid #26344c}
+:root{--navy:#091426;--navy2:#132746;--gold:#e7b84b;--ink:#172033;--muted:#69758a;--line:#e4e9f0}
+*{box-sizing:border-box}body{margin:0;background:#f5f7fb;color:var(--ink);font:16px/1.5 Arial,sans-serif}
 .wrap{max-width:1120px;margin:auto;padding:0 20px}
-.top{height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}
-.brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:3px;font-size:25px}
-.mark{width:38px;height:38px;border:2px solid var(--gold);transform:skew(-12deg);display:grid;place-items:center;color:var(--gold);font-size:20px}
-.brand small{display:block;font-size:9px;letter-spacing:4px;color:#c5cedc;font-weight:500}
-nav{display:flex;gap:24px;padding:0 0 16px;color:#d7deea;font-size:14px}
-nav a{color:inherit;text-decoration:none}nav a:hover{color:var(--gold)}
-.search{width:min(360px,40vw);padding:11px 14px;border-radius:8px;border:1px solid #34425a;background:#111a2b;color:white}
-.hero{background:linear-gradient(110deg,#0a1222 10%,#10244a 65%,#080d18);color:white;padding:58px 0}
-.hero-in{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:30px}
-.eyebrow{color:var(--gold);font-weight:bold;letter-spacing:2px;text-transform:uppercase;font-size:12px}
-h1{font-size:clamp(34px,5vw,54px);line-height:1.06;margin:12px 0}
-.hero p{color:#c4cede;max-width:540px}
-.hero-art{min-height:210px;border:1px solid #30466c;border-radius:18px;background:radial-gradient(circle at 50% 45%,#2858a5,#101b31 58%,#0a1222);display:grid;place-items:center;font-size:76px}
-.btn{display:inline-block;background:var(--gold);color:#171717;text-decoration:none;padding:12px 18px;border-radius:8px;font-weight:800;margin-top:12px}
-section{padding:36px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:18px}
-h2{margin:0;font-size:25px}.muted{color:#68758a;font-size:14px}
+header{background:var(--navy);color:white}
+.head{height:78px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-size:27px;font-weight:800;letter-spacing:4px}.logo span{color:var(--gold)}
+.sub{font-size:9px;letter-spacing:3px;color:#bdc8d9}
+nav{display:flex;gap:22px;padding:0 0 15px}nav a{color:#e4eaf3;text-decoration:none;font-size:14px}
+.hero{background:linear-gradient(110deg,var(--navy),var(--navy2));color:white;padding:48px 0}
+.hero h1{font-size:clamp(32px,5vw,50px);line-height:1.08;margin:8px 0 12px;max-width:650px}
+.hero p{color:#d0d8e5;max-width:600px}.eyebrow{color:var(--gold);font-size:12px;font-weight:bold;letter-spacing:2px}
+.hero a{display:inline-block;margin-top:12px;padding:12px 18px;border-radius:8px;background:var(--gold);color:#1b1b1b;text-decoration:none;font-weight:bold}
+section{padding:34px 0}.heading{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:18px}h2{margin:0;font-size:25px}.muted{color:var(--muted);font-size:13px}
 .categories{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
-.cat{background:white;border:1px solid #e0e5ed;border-radius:12px;padding:18px;text-decoration:none;color:#172033;font-weight:700}
-.cat span{display:block;font-size:26px;margin-bottom:8px}
+.category{background:white;border:1px solid var(--line);border-radius:12px;padding:18px;font-weight:bold}
+.category b{display:block;font-size:25px;margin-bottom:5px}
 .products{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.card{background:white;border:1px solid #e0e5ed;border-radius:13px;overflow:hidden}
-.product-art{height:145px;background:linear-gradient(145deg,#e8edf5,#d7e0ee);display:grid;place-items:center;font-size:54px}
-.card-body{padding:15px}.tag{font-size:11px;color:#8a6413;font-weight:bold;text-transform:uppercase;letter-spacing:1px}
-.card h3{font-size:16px;margin:6px 0}.price{font-size:20px;font-weight:800;margin:10px 0 0}
-.note{font-size:12px;color:#778296;margin-top:10px}
-.card .btn{display:block;text-align:center;margin-top:12px;padding:10px;font-size:14px}
-.info{background:#e9eef6;border:1px solid #d8e0ec;padding:17px;border-radius:12px;color:#46536a;font-size:14px}
-footer{background:var(--bg);color:#c2cada;padding:28px 0;margin-top:20px;font-size:13px}
-@media(max-width:760px){.top{height:auto;padding:18px 0;flex-wrap:wrap}.search{order:3;width:100%}nav{gap:15px;overflow:auto;white-space:nowrap}.hero-in{grid-template-columns:1fr}.hero-art{min-height:150px}.categories{grid-template-columns:repeat(2,1fr)}.products{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:390px){.products{grid-template-columns:1fr}.product-art{height:130px}}
+.card{background:white;border:1px solid var(--line);border-radius:13px;overflow:hidden}
+.photo{height:150px;display:grid;place-items:center;background:linear-gradient(145deg,#eaf0f8,#dce5f1);font-size:58px}
+.info{padding:15px}.tag{color:#96701d;text-transform:uppercase;letter-spacing:1px;font-size:10px;font-weight:bold}
+h3{font-size:17px;margin:6px 0}.desc{color:var(--muted);font-size:13px;min-height:38px}
+.price{font-size:19px;font-weight:800;margin:10px 0}
+.buy{display:block;text-align:center;background:var(--navy2);color:white;padding:10px;border-radius:7px;text-decoration:none;font-weight:bold;font-size:14px}
+.buy:hover{background:#203d68}
+.notice{background:#fff8e8;border:1px solid #f0dfb6;border-radius:10px;padding:14px;color:#6c5520;font-size:13px}
+footer{background:var(--navy);color:#c7d0df;padding:25px 0;font-size:13px}
+@media(max-width:760px){.head{height:auto;padding:17px 0;flex-wrap:wrap}nav{overflow:auto;white-space:nowrap}.categories{grid-template-columns:repeat(2,1fr)}.products{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:420px){.products{grid-template-columns:1fr}.photo{height:130px}}
 </style>
 </head>
 <body>
-<header>
- <div class="wrap">
-  <div class="top">
-   <div class="brand"><div class="mark">E</div><div>ELMOR<small>TECNOLOGIA E GAMES</small></div></div>
-   <input class="search" id="search" type="search" placeholder="Buscar produtos..." aria-label="Buscar produtos">
-  </div>
-  <nav><a href="#inicio">Início</a><a href="#categorias">Categorias</a><a href="#destaques">Destaques</a><a href="#sobre">Sobre a ELMOR</a></nav>
- </div>
-</header>
+<header><div class="wrap">
+ <div class="head"><div><div class="logo"><span>E</span>LMOR</div><div class="sub">TECNOLOGIA ACESSÍVEL</div></div></div>
+ <nav><a href="#inicio">Início</a><a href="#categorias">Categorias</a><a href="#produtos">Produtos</a><a href="#sobre">Sobre</a></nav>
+</div></header>
 <main>
- <section class="hero" id="inicio"><div class="wrap hero-in">
-  <div><div class="eyebrow">Tecnologia • Games • Acessórios</div><h1>Tecnologia que acompanha você.</h1><p>Encontre acessórios e equipamentos para estudar, trabalhar e jogar. Uma vitrine feita para facilitar sua busca.</p><a class="btn" href="#destaques">Explorar produtos</a></div>
-  <div class="hero-art" aria-label="Ilustração de tecnologia">⌨️ 🎧 🖱️</div>
- </div></section>
- <section id="categorias"><div class="wrap"><div class="section-head"><h2>Explore por categoria</h2><span class="muted">Escolha o que procura</span></div>
-  <div class="categories">
-   <a class="cat" href="#destaques" data-filter="Informática"><span>💻</span>Informática</a>
-   <a class="cat" href="#destaques" data-filter="Games"><span>🎮</span>Games</a>
-   <a class="cat" href="#destaques" data-filter="Periféricos"><span>⌨️</span>Periféricos</a>
-   <a class="cat" href="#destaques" data-filter="Acessórios"><span>🔌</span>Acessórios</a>
-  </div>
- </div></section>
- <section id="destaques"><div class="wrap"><div class="section-head"><h2>Produtos em destaque</h2><span class="muted">Vitrine demonstrativa</span></div>
-  <div class="products" id="products">
-   <article class="card" data-category="Periféricos"><div class="product-art">🎧</div><div class="card-body"><div class="tag">Periféricos</div><h3>Headset gamer</h3><div class="muted">Conforto para jogos e chamadas</div><div class="price">Consulte o preço</div><div class="note">Produto demonstrativo. Adicione um link autorizado quando estiver elegível.</div><a class="btn" href="#sobre">Link em preparação</a></div></article>
-   <article class="card" data-category="Periféricos"><div class="product-art">⌨️</div><div class="card-body"><div class="tag">Periféricos</div><h3>Teclado para jogos</h3><div class="muted">Opção para seu setup</div><div class="price">Consulte o preço</div><div class="note">Produto demonstrativo. Adicione um link autorizado quando estiver elegível.</div><a class="btn" href="#sobre">Link em preparação</a></div></article>
-   <article class="card" data-category="Games"><div class="product-art">🎮</div><div class="card-body"><div class="tag">Games</div><h3>Controle para PC</h3><div class="muted">Para jogos compatíveis</div><div class="price">Consulte o preço</div><div class="note">Produto demonstrativo. Adicione um link autorizado quando estiver elegível.</div><a class="btn" href="#sobre">Link em preparação</a></div></article>
-   <article class="card" data-category="Informática"><div class="product-art">🖥️</div><div class="card-body"><div class="tag">Informática</div><h3>Monitor</h3><div class="muted">Mais espaço para suas tarefas</div><div class="price">Consulte o preço</div><div class="note">Produto demonstrativo. Adicione um link autorizado quando estiver elegível.</div><a class="btn" href="#sobre">Link em preparação</a></div></article>
-  </div>
- </div></section>
- <section id="sobre"><div class="wrap"><div class="info"><strong>Sobre esta versão:</strong> este é o primeiro protótipo visual da ELMOR. Os produtos e textos são exemplos, não ofertas reais. Preços, disponibilidade, imagens e links precisam ser conferidos antes de publicar. A ELMOR não processa pagamentos nem realiza entregas nesta versão.</div></div></section>
+<section class="hero" id="inicio"><div class="wrap">
+ <div class="eyebrow">TECNOLOGIA • INFORMÁTICA • GAMES</div>
+ <h1>Mais tecnologia, sem pesar no bolso.</h1>
+ <p>Uma seleção de acessórios e equipamentos para o dia a dia, estudos e diversão.</p>
+ <a href="#produtos">VER PRODUTOS</a>
+</div></section>
+<section id="categorias"><div class="wrap">
+ <div class="heading"><h2>Explore por categoria</h2><span class="muted">Encontre o que precisa</span></div>
+ <div class="categories">
+  <div class="category"><b>🖱️</b>Mouses</div><div class="category"><b>⌨️</b>Teclados</div>
+  <div class="category"><b>🎧</b>Áudio</div><div class="category"><b>🎮</b>Games</div>
+ </div>
+</div></section>
+<section id="produtos"><div class="wrap">
+ <div class="heading"><h2>Achados ELMOR</h2><span class="muted">Produtos de entrada</span></div>
+ <div class="products">
+  <article class="card"><div class="photo">🖱️</div><div class="info"><div class="tag">Mouse</div><h3>Mouse sem fio</h3><div class="desc">Praticidade para notebook e computador.</div><div class="price">Consulte o preço</div><a class="buy" href="#sobre">Link do produto em breve</a></div></article>
+  <article class="card"><div class="photo">⌨️</div><div class="info"><div class="tag">Teclado</div><h3>Teclado USB</h3><div class="desc">Uma opção simples para estudar e trabalhar.</div><div class="price">Consulte o preço</div><a class="buy" href="#sobre">Link do produto em breve</a></div></article>
+  <article class="card"><div class="photo">🎧</div><div class="info"><div class="tag">Áudio</div><h3>Headset básico</h3><div class="desc">Para chamadas, aulas e jogos.</div><div class="price">Consulte o preço</div><a class="buy" href="#sobre">Link do produto em breve</a></div></article>
+  <article class="card"><div class="photo">🎮</div><div class="info"><div class="tag">Games</div><h3>Controle para PC</h3><div class="desc">Para jogos compatíveis com controle.</div><div class="price">Consulte o preço</div><a class="buy" href="#sobre">Link do produto em breve</a></div></article>
+ </div>
+</div></section>
+<section id="sobre"><div class="wrap">
+ <div class="notice"><strong>Importante:</strong> esta é uma vitrine demonstrativa. Os produtos, preços e links ainda precisam ser conferidos e preenchidos. Antes de publicar ofertas, confirme disponibilidade, preço e condições diretamente com o vendedor. Se houver comissão por indicação, informe isso claramente ao visitante.</div>
+</div></section>
 </main>
-<footer><div class="wrap">© 2026 ELMOR Tecnologia e Games · Protótipo de vitrine. Consulte sempre as condições do vendedor antes de comprar.</div></footer>
-<script>
-const search=document.getElementById('search');
-const cards=[...document.querySelectorAll('.card')];
-let active='';
-function filter(){const q=search.value.toLowerCase();cards.forEach(c=>{const matchText=c.innerText.toLowerCase().includes(q);const matchCat=!active||c.dataset.category===active;c.style.display=matchText&&matchCat?'':'none';});}
-search.addEventListener('input',filter);
-document.querySelectorAll('[data-filter]').forEach(a=>a.addEventListener('click',()=>{active=a.dataset.filter;filter();}));
-</script>
+<footer><div class="wrap">© 2026 ELMOR Tecnologia e Games · Tecnologia acessível para o dia a dia.</div></footer>
 </body></html>
